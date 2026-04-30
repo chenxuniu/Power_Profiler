@@ -21,7 +21,7 @@ The toolkit includes multiple modules:
 - `idle_cpu_high_freq.py`: CPU power monitoring using Intel RAPL
 - `idle_gpu_high_freq.py`: GPU power monitoring using NVIDIA-SMI
 - `idle_system_high_freq.py`: System power monitoring using iDRAC/Redfish
-- `run_energy_monitoring.sh`: Combined monitoring script
+- `run_energy_monitoring.sh`: Helper script for combined monitoring
 
 ### Load Power Profiling
 - Tools for measuring energy consumption under various workloads
